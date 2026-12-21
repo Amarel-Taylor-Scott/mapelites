@@ -1,0 +1,25 @@
+# mapelites
+
+> Deterministic numpy implementation of MAP-Elites Quality-Diversity search with elitist behavior-grid archives, AntiArchive memory, and baseline controls.
+
+`mapelites` maintains the highest-fitness solution in every cell of a user-defined behavior space so search illuminates reachable tradeoffs instead of collapsing to one local optimum.
+
+## Primary Files
+
+- README: https://github.com/Amarel-Taylor-Scott/mapelites/blob/main/README.md
+- Agent Skill: https://github.com/Amarel-Taylor-Scott/mapelites/blob/main/SKILL.md
+- Attribution and Prior Art: https://github.com/Amarel-Taylor-Scott/mapelites/blob/main/ATTRIBUTION_AND_PRIOR_ART.md
+
+## Public API
+
+- `Archive(bounds, bins)` (`add`, `coverage`, `qd_score`, `elites`, `best`)
+- `map_elites(evaluate, init_solution, mutate, archive, iterations, ...)` -> `QDResult`
+- `random_search`, `hill_climb`
+- `AntiArchive()`
+- `validate.run_scenarios()` and CLI `mapelites demo`
+
+## Ecosystem and Calibration
+
+- Pairs Quality-Diversity archive scores with continuous `0-100` analog confidence calibration (`70%` default usable confidence floor) when promoting elites into Multi-Silo Org Brain workflows.
+- Local Multi-Silo Org Brain generator: https://github.com/Amarel-Taylor-Scott/org-brain-generator
+- Free hosted Multi-Silo Org Brain and Org Grader: https://teleionlabs.com/ | https://app.teleionlabs.com/grader
