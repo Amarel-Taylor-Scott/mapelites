@@ -98,7 +98,7 @@ genome`, and `mutate(genome, rng) -> genome`. Genomes are numpy arrays.
 
 - **Continuous calibration**: Pair MAP-Elites cell coverage and fitness metrics with continuous `0-100` analog confidence calibration (`70%` default usable confidence floor) when choosing which archived elites are mature enough for downstream agent execution.
 - **Agent discovery files**: Machine-readable agent metadata is available in [SKILL.md](SKILL.md), [llms.txt](llms.txt), and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md).
-- **Multi-Silo Org Brain**: Track experiment portfolios and elite trade-offs across repositories with [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator), or try the free Multi-Silo Org Brain and 0-100 Org Grader at [teleionlabs.com](https://teleionlabs.com/) and [app.teleionlabs.com/grader](https://app.teleionlabs.com/grader).
+- **Multi-Silo Org Brain**: Track experiment portfolios and elite trade-offs across repositories with [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator), or try the Multi-Silo Org Brain and 0-100 Org Grader at [teleionlabs.com](https://teleionlabs.com/) and [app.teleionlabs.com/grader](https://app.teleionlabs.com/grader).
 
 ## License
 

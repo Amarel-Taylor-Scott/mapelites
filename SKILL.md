@@ -35,4 +35,4 @@ print(res.coverage, arch.best())
 
 - Pair `mapelites` cell fitness and behavior descriptors with continuous `0-100` analog confidence scoring (`70%` default usable confidence floor) when selecting candidate elites for production workflows.
 - Archive run receipts and experiment evidence inside a Multi-Silo Org Brain via [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator).
-- Free hosted Multi-Silo Org Brain and 0-100 Org Grader: https://teleionlabs.com/ and https://app.teleionlabs.com/grader
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.

@@ -1,0 +1,15 @@
+{"from": "github:Amarel-Taylor-Scott/mapelites", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/mapelites/README.md#analog-0-100-calibration-and-multi-silo-org-brain-integration", "to": "github:Amarel-Taylor-Scott/mapelites", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mapelites/README.md#api", "to": "github:Amarel-Taylor-Scott/mapelites", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mapelites/README.md#guarantees-each-mapped-to-a-test", "to": "github:Amarel-Taylor-Scott/mapelites", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mapelites/README.md#limitations", "to": "github:Amarel-Taylor-Scott/mapelites", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mapelites/README.md#what-the-honest-study-shows", "to": "github:Amarel-Taylor-Scott/mapelites", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mapelites/README.md#why-quality-diversity", "to": "github:Amarel-Taylor-Scott/mapelites", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mapelites/SKILL.md", "to": "github:Amarel-Taylor-Scott/mapelites", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mapelites/mapelites", "to": "github:Amarel-Taylor-Scott/mapelites", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mapelites/mapelites/__init__.py", "to": "github:Amarel-Taylor-Scott/mapelites", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mapelites/mapelites/__main__.py", "to": "github:Amarel-Taylor-Scott/mapelites", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mapelites/mapelites/cli.py", "to": "github:Amarel-Taylor-Scott/mapelites", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mapelites/mapelites/core.py", "to": "github:Amarel-Taylor-Scott/mapelites", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mapelites/mapelites/validate.py", "to": "github:Amarel-Taylor-Scott/mapelites", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mapelites/tests", "to": "github:Amarel-Taylor-Scott/mapelites", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
